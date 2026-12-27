@@ -1,0 +1,14 @@
+arm,macro composition,macro computed copy,N,changed answer tokens vs history,history wins,history losses
+oracle,0.61722,0.9321,225,167,1,90
+copyonly,0.23086,0.2486,225,135,8,2
+linear,0.09506,0.1358,225,169,32,2
+early,0.00556,0,225,217,46,0
+quadratic,0.26605,0.28634,225,4,0,0
+additive,0.10617,0.1358,225,170,31,3
+history,0.26605,0.28634,225,0,0,0
+swapped,0.25988,0.28378,225,46,2,1
+mean_trace,0.27099,0.30662,225,86,2,3
+other_1,0.24877,0.27329,225,75,4,1
+other_2,0.26543,0.27823,225,70,1,1
+early_gate,0.24321,0.29428,225,74,6,2
+early_swap,0.23765,0.26967,225,80,8,3
